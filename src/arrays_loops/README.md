@@ -169,3 +169,6 @@ val input = readLine()
 val number = input?.toIntOrNull() ?: 0
 val element = arr.getOrNull(index) ?: defaultValue
 ```
+
+
+git push test
